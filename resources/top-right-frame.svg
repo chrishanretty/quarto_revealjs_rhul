@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width= "14" height="14">
+  <defs>
+    <pattern id="checkerboard" width="2" height="2" patternUnits="userSpaceOnUse">
+      <!-- top-left square -->
+      <rect x="0" y="0" width="1" height="1" fill="#bbb9dd"/>
+      <!-- top-right square -->
+      <rect x="1" y="0" width="1" height="1" fill="#7f82bf"/>
+      <!-- bottom-left square -->
+      <rect x="0" y="1" width="1" height="1" fill="#7f82bf"/>
+      <!-- bottom-right square -->
+      <rect x="1" y="1" width="1" height="1" fill="#bbb9dd"/>
+    </pattern>
+  </defs>
+
+  <!-- Use the pattern to fill any shape -->
+  <!-- checkerboard in top left -->
+  <rect x="0" y="0" width="7" height="7" fill="#bbb9dd" />
+  <rect x="7" y="0" width="7" height="7" fill="url(#checkerboard)" />
+  <rect x="7" y="7" width="7" height="7" fill="#156db5" />
+</svg>

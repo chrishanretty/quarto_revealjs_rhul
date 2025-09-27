@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14">
+  <defs>
+    <pattern id="checker" x="0" y="0" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="1" height="1" fill="#8083bf" fill-opacity="1"></rect>
+      <rect x="2" y="1" width="1" height="1" fill="#bdbbde" fill-opacity="1"></rect>
+      <rect x="1" y="2" width="1" height="1" fill="#bdbbde" fill-opacity="1"></rect>
+      <rect x="2" y="2" width="1" height="1" fill="#8083bf" fill-opacity="1"></rect>
+    </pattern>
+  </defs>
+  
+  <rect x = "0" y = "0" width="7" height="7" fill="#eb651d"></rect>
+  <rect x = "7" y = "0" width="7" height="7" fill="#41464d"></rect>
+  <rect x = "0" y = "7" width="7" height="7" fill="#bbb9dd"></rect>
+
+</svg>

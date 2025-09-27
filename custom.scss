@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+
+$presentation-title-slide-text-align: left;
+
+/*-- scss:rules --*/
+.quarto-title-author-name {
+    color: $brand-brick;
+}
+.slide-number, .reveal.has-logo .slide-number {
+      color: #202A30 !important;
+
+}
+ul li::marker {
+  color: $brand-brick;
+}
+code {
+    background-color: $brand-almond;
+}
+

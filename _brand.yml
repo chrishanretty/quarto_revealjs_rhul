@@ -1,0 +1,61 @@
+meta:
+  name: brand.yml
+
+logo:
+  images:
+    icon-color: logos/logo-large-london-cmyk-1.svg
+    wide-color: logos/logo-small-london-cmyk.svg
+    tall-color: logos/logo-small-london-cmyk.svg
+  small: icon-color
+  medium: wide-color
+  large: tall-color
+
+color:
+
+  palette:
+    brick: "#EB641E"
+    slate: "#202A30"
+    almond: "#fff1df"
+    frenchgrey: "#b4c4d0"
+    pink: "#f17cb0"
+    darkblue: "#0a6ec4"
+    purple: "#bdbbff"
+    lightblue: "#1fd7fa"
+    green: "#00b585"
+    lightgreen: "#cced2b"
+
+  foreground: black
+  background: white
+  primary: brick
+  secondary: pink
+  tertiary: darkblue
+  success: green
+  info: purple
+  warning: brick
+  danger: red
+  light: almond
+  dark: slate
+
+typography:
+
+  fonts:
+    - family: Public Sans
+      source: google
+    - family: Arial
+    - family: B612 Mono
+      source: google
+    - family: Space Grotesk
+      weight: semi-bold
+      source: google
+
+  base:
+    family: Public Sans
+    line-height: 1.6
+  headings:
+    family: Space Grotesk
+    weight: normal
+  link:
+    color: brick
+  monospace:
+    family: B612 Mono 
+    size: 1em

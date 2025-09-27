@@ -1,0 +1,117 @@
+---
+title: Quack medicine
+author:
+  - name: Thomas Holloway
+    orcid: 0000-0004-0532-1444
+    email: th@rhul.ac.uk
+    affiliations:
+      - name: "Royal Holloway, University of London"
+        address: Egham Hill
+        city: Egham
+        postal-code: TW20 0EX
+  - name: Jane Holloway
+    orcid: 0000-0002-6329-1007
+    email: jh@rhul.ac.uk
+    affiliations:
+      - name: "Royal Holloway, University of London"
+        address: Egham Hill
+        city: Egham
+        postal-code: TW20 0EX
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    css: rhul-style.css
+    transition: fade
+    width: 1600
+    height: 900
+    background-transition: fade
+    include-after-body: "hide-things-on-title-page.html"
+    slide-number: c
+    show-slide-number: all
+    footer: "Royal Holloway, University of London"
+    center-title-slide: true
+    filters: 
+     - cycle-title-bg.lua
+    title-slide-attributes:
+      data-background-color: "#202A30"
+      data-background-image: "logos/logo-large-london-cmyk-1.svg"
+      data-background-size: "15rem"
+      data-background-position: "10% 10%"
+---
+
+
+# Initial section slide
+
+## Foo
+
+This is some text
+
+## Here is a new slide?
+
+With body text.
+
+# New section
+
+## New slide within that new section
+
+This slide contains an unordered list.
+
+ - There's some text here
+ - And also here
+ - ... but not here
+
+# New section 2
+
+## New slide 2 within that new section 2
+
+This slide contains an unordered list.
+
+ - There's some text here
+ - And also here
+ - ... but not here
+
+# New section 3
+
+## New slide 3 within that new section 3
+
+This slide contains an unordered list.
+
+ - There's some text here
+ - And also here
+ - ... but not here
+
+# New section 4
+
+## New slide 4 within that new section 4
+
+This slide contains an ordered list.
+
+1. There's some text here
+2. And also here
+3. ... but not here
+
+## Page with a blockquote
+
+> "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam
+> commodo auctor est, eu tempor tellus venenatis at. Vivamus in erat
+> sit amet nulla convallis porttitor. Curabitur vehicula facilisis
+> sapien et pharetra. Etiam in ultricies justo. Integer a maximus
+> ante. Nunc dolor massa, viverra id tellus in, fringilla viverra
+> odio. "
+
+
+## Page with a custom image
+
+<img src = "https://picsum.photos/300" class = "clipped">
+
+## Page with a code chunk
+
+```
+Reveal.on('ready', event => {
+      if (event.indexh === 0) {
+        document.querySelector("div.has-logo > img.slide-logo").style.display = "none";
+      }
+});
+```
+
+# Starred section break {.starred}
